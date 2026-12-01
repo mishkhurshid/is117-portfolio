@@ -11,6 +11,6 @@ A planned, evidence-led personal portfolio for Enterprise AI, data, and software
 - Project 3: [Portfolio — this repository](https://github.com/mishkhurshid/is117-portfolio)
 - Career research reference: [AI Career Research](https://github.com/mishkhurshid/ai-career-research)
 
-**Open:** public résumé destination pending approval; deployed portfolio site not yet available; peer review and retest pending. No feedback or completed usability checks are claimed. The provided résumé was reviewed privately rather than published with personal contact details.
+**Open:** deployed portfolio site not yet available; peer review and retest pending. No feedback or completed usability checks are claimed. [Public résumé](RESUME.md) is available with personal phone and email removed.
 
 **AI disclosure:** AI assisted with drafting the planning record and repository setup; the student must review decisions and verify claims.
