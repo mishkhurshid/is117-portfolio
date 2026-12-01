@@ -22,7 +22,7 @@
 ## Four user stories and observable acceptance checks
 1. **As a recruiter**, I want to understand Mishal's focus quickly so I can decide whether to inspect her work. **Check:** On the home page, a reviewer can name her field and identify a featured project without scrolling through long paragraphs.
 2. **As a hiring manager**, I want to open each relevant project repository so I can inspect actual work. **Check:** STAR, Tastee Cafe, and the portfolio repository each have a labeled working GitHub destination; any additional AI Career Research or web-server project is identified accurately.
-3. **As a potential internship contact**, I want professional profile and résumé links so I can evaluate and contact her. **Check:** GitHub and LinkedIn lead to her *own* profiles, and a readable, up-to-date résumé opens on mobile and desktop. The LinkedIn destination has been supplied, while a public résumé destination is still pending privacy review; **do not invent them**.
+3. **As a potential internship contact**, I want professional profile and résumé links so I can evaluate and contact her. **Check:** GitHub and LinkedIn lead to her *own* profiles, and a readable, up-to-date résumé opens on mobile and desktop. The LinkedIn destination has been supplied, while the public résumé is available at [RESUME.md](RESUME.md); **do not invent them**.
 4. **As a visitor on my phone**, I want an easy-to-scan page so I can find relevant content without zooming. **Check:** At approximately 375 px viewport width, menu, project cards and links remain readable and keyboard focus is visible; test result must be recorded after implementation.
 
 ## Essential pages / features and destinations
@@ -32,7 +32,7 @@
 | Projects | 2–4 cards with role, outcome and links; honest descriptions | Planned |
 | GitHub profile | Link to own profile | https://github.com/mishkhurshid |
 | LinkedIn profile | Link to own profile, no guessed URL | https://www.linkedin.com/in/mishal-khurshid-2b61a4277/ (user-provided; link functionality not independently checked) |
-| Résumé | Downloadable/readable PDF or accessible page, no invented credentials | **Resume supplied and read (one-page PDF), contact details removed in redacted PDF; GitHub upload pending (binary upload not supported by connected tool)** |
+| Résumé | Downloadable/readable PDF or accessible page, no invented credentials | [Public résumé](RESUME.md) — readable Markdown version, personal phone and email removed |
 | Project repository 1 — STAR (T-shirt) | Repository and, when working, site | https://github.com/mishkhurshid/is-117-brand-studio / https://mishkhurshid.github.io/is-117-brand-studio/ |
 | Project repository 2 — Tastee Cafe (group business) | Repository and research documentation site | https://github.com/mishkhurshid/is117-group-business / https://mishkhurshid.github.io/is117-group-business/ |
 | Project repository 3 — Portfolio (this project) | Own GitHub repository and future deployed site | https://github.com/mishkhurshid/is117-portfolio (created; live site not yet deployed) |
@@ -62,7 +62,7 @@ For each incoming issue: record **implement / investigate / defer / decline** wi
 
 ## Immediate open work
 - Publish a documentation or portfolio website when ready and record its actual deployed URL.
-- Verify LinkedIn link; upload the redacted résumé PDF to this repository and verify its public link.
+- Verify LinkedIn link and test the published redacted résumé on mobile.
 - Request actual peer feedback and document decision, linked revision, verification and reviewer retry.
 - Build/deploy the portfolio in a later milestone, not required for Plan.
 - Verify AI-assisted text and project claims against originals.
@@ -84,19 +84,22 @@ For each incoming issue: record **implement / investigate / defer / decline** wi
 | Next.js | React components and static export | Requires export configuration and repository base path |
 | SvelteKit | Static adapter and reusable Svelte components | Additional syntax to learn |
 Proposed choice: Next.js, to practice React and reuse project cards. Official [Next.js static export docs](https://nextjs.org/docs/app/guides/static-exports) confirm output: export generates an out directory; [SvelteKit docs](https://svelte.dev/docs/kit/adapter-static) confirm its static adapter. Publish static output to GitHub Pages and check asset paths and links. No backend or form library needed initially.
-React example: a ProjectCard component can display STAR or Tastee Cafe using different props. State could remember whether a visitor expanded project details; updating it changes the displayed content. Checked against [React state docs](https://react.dev/learn/state-a-components-memory). Documentary viewing and personal reflection remain for the student; no viewing claimed by AI.
+React example: a ProjectCard component can display STAR or Tastee Cafe using different props. State could remember whether a visitor expanded project details; updating it changes the displayed content. Checked against [React state docs](https://react.dev/learn/state-a-components-memory). Student reports completing the documentary activity on November 30; the ProjectCard and expanded-details state example above is the proposed site application.
 
 ### Accessibility, privacy and measurement
 - Keyboard: Tab/Shift+Tab through navigation and cards; visible focus, logical order, Enter opens links. Phone: 375px and actual phone if available; no horizontal scrolling, readable text, correct links. Check contrast and meaningful image alt text; use owned or licensed images and system fonts. If a link fails, offer a clearly labeled repository fallback.
-- Data minimization: no contact form, accounts, analytics cookies or visitor data collection in first build. Publish only owner-approved redacted résumé; no phone, personal email, UCID, private career reflection or secrets. Inspect files and Git history before publishing; reflection stays in Canvas.
+- Data minimization: no contact form, accounts, analytics cookies or visitor data collection in first build. Use the owner-authorized redacted résumé; no phone, personal email, UCID, private career reflection or secrets. Inspect files and Git history before publishing; reflection stays in Canvas.
 - Measure task success: ask three consenting classmates to find Tastee Cafe contribution and open code within 60 seconds without help. Use phone stopwatch and anonymous tally; target 3/3, note obstacles and revise. No actual test claimed.
 - SEO title: Mishal Khurshid | Enterprise AI Student Portfolio. Description: Explore my software projects, research and technical experience at NJIT. LinkedIn post draft: Explore my portfolio and the project decisions behind STAR and Tastee Cafe. Preview: same title, description and an owner-created project screenshot; goal is to open project evidence.
 
 ### AI review and GitHub feedback decisions
-AI proposed layout, then framework, then checks; owner review of these proposals is pending. Official documentation checked for static export and React state. No implementation code requested for this checkpoint.
+AI proposed layout, then framework, then checks; owner approved the clean project-first design and proposed framework on November 30. Official documentation checked for static export and React state. No implementation code requested for this checkpoint.
 - [STAR #12](https://github.com/mishkhurshid/is-117-brand-studio/issues/12): investigate size-guide evidence before promising improvements; portfolio should distinguish existing features from future work.
 - [STAR #13](https://github.com/mishkhurshid/is-117-brand-studio/issues/13) and [#14](https://github.com/mishkhurshid/is-117-brand-studio/issues/14): defer additional imagery until permissions and usefulness are checked; use concise evidence screenshots instead of decorative images initially.
 - [Tastee #5](https://github.com/mishkhurshid/is117-group-business/issues/5): incorporate distinction between verified research and hypotheses into project story; do not claim actual customer validation.
 - [Portfolio #1](https://github.com/mishkhurshid/is117-portfolio/issues/1): request classmate explain Tastee story in their own words and describe phone test; record their actual comment, revision and retry. No peer response yet; keep issue open and contact Professor Williams if waiting near deadline. These cross-project feedback decisions are proposed, not claims that those issues are resolved.
 
 Guide: https://keithwilliams.org/is117-demo-days/process/project-plan/
+
+### November 30 owner confirmation
+Owner approved the proposed design and reported completing the documentary activity. Owner supplied the latest résumé and authorized publication with personal contact details removed; [public résumé](RESUME.md). Owner reports sending the classmate review request. Actual classmate response and feedback-driven revision remain pending; issue #1 stays open.
