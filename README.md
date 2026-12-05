@@ -1,8 +1,19 @@
 # Mishal Khurshid — IS117 Portfolio
 
-**Current milestone:** [Review 2 · Portfolio Plan](PLAN.md) (November 17, 2026)
+**Current milestone:** Review 3 — Build A/B (December 4, 2026).
 
-A planned, evidence-led personal portfolio for Enterprise AI, data, and software internships. **The site is not yet deployed; this repository currently documents the plan.**
+- [Build A/B record (website)](https://mishkhurshid.github.io/is117-portfolio/build-ab.html) · [record source](build-ab.html)
+- [Layout A](https://mishkhurshid.github.io/is117-portfolio/) · [Layout B](https://mishkhurshid.github.io/is117-portfolio/layout-b.html)
+- [Review 2 plan](PLAN.md) · [Public résumé](RESUME.md)
+- [Peer feedback #1](https://github.com/mishkhurshid/is117-portfolio/issues/1)
+
+Static HTML and CSS committed to main. GitHub Pages deployment and actual peer checks remain unverified. Enable Pages from main / root in Settings if necessary. Local preview: clone this repository and run `python3 -m http.server 8000`.
+
+# Mishal Khurshid — IS117 Portfolio
+
+**Previous milestone:** [Review 2 · Portfolio Plan](PLAN.md) (November 17, 2026)
+
+A planned, evidence-led personal portfolio for Enterprise AI, data, and software internships. The earlier plan preceded this build.
 
 - [Planning record: approaches, user stories, links, checks, and decisions](PLAN.md)
 - [GitHub profile](https://github.com/mishkhurshid) · [LinkedIn](https://www.linkedin.com/in/mishal-khurshid-2b61a4277/)
