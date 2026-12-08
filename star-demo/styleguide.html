@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The live STAR style guide, sharing the storefront's proposed wordmark, typography, and neutral color tokens."
+    />
+    <title>STAR | Live style guide</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="styleguide.js" defer></script>
+  </head>
+  <body class="styleguide-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand-link" href="index.html" aria-label="STAR storefront home"
+        ><img
+          class="wordmark"
+          src="assets/star-wordmark.svg"
+          alt="STAR wordmark proposal"
+          width="260"
+          height="48"
+      /></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Shop</a
+        ><a class="nav-link" href="styleguide.html" aria-current="page"
+          >Style guide</a
+        ><a class="nav-link" href="studio.html"
+          >Studio <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+      <span class="micro-label">STAR / Live guide</span>
+    </header>
+    <main id="main">
+      <section class="page-hero wrap" aria-labelledby="guide-title">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span> STAR / Identity
+        </p>
+        <h1 id="guide-title">A clear point<br />of view.</h1>
+        <p class="hero-summary">
+          The live design tokens, type, and components used by the STAR
+          storefront. The wordmark shown here is a proposal awaiting review.
+        </p>
+      </section>
+      <nav class="page-subnav wrap" aria-label="Style guide sections">
+        <a class="section-link" href="#direction">00 Direction</a
+        ><a class="section-link" href="#logo">01 Logo</a
+        ><a class="section-link" href="#palette">02 Color</a
+        ><a class="section-link" href="#type">03 Type</a
+        ><a class="section-link" href="#spacing">04 Space</a
+        ><a class="section-link" href="#buttons">05 Buttons</a
+        ><a class="section-link" href="#voice">06 Voice</a>
+      </nav>
+
+      <section
+        id="direction"
+        class="guide-section wrap"
+        aria-labelledby="direction-title"
+      >
+        <div class="section-heading">
+          <span class="section-number">00 / Direction</span>
+          <h2 id="direction-title">Decisions first.</h2>
+          <p>Record your agreed reasoning in SPEC.md, then reflect it here.</p>
+        </div>
+        <div class="guide-content">
+          <span class="draft-label"
+            >Audience hypotheses, not customer research</span
+          >
+          <div class="decision-grid">
+            <div>
+              <h3>Audience</h3>
+              <p class="undecided">Primary hypothesis</p>
+              <p>
+                College students and young adults around 18–25; class, coffee
+                shops, and casual outings.
+              </p>
+            </div>
+            <div>
+              <h3>Archetype</h3>
+              <p class="undecided">Ruler</p>
+              <p>
+                Elegant, confident, and simple; poised without feeling formal.
+              </p>
+            </div>
+            <div>
+              <h3>Visual direction</h3>
+              <p class="undecided">Modernist</p>
+              <p>
+                Clean structure, neutral colors, and simple typography. The
+                annotated comparison remains project evidence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="logo"
+        class="guide-section wrap"
+        aria-labelledby="logo-title"
+      >
+        <div class="section-heading">
+          <span class="section-number">01 / Logo</span>
+          <h2 id="logo-title">A wordmark<br />proposal.</h2>
+          <p>
+            A one-color draft appears in the storefront header. Learner review
+            is still pending.
+          </p>
+        </div>
+        <div class="guide-content">
+          <div class="logo-board">
+            <img
+              src="assets/star-wordmark.svg"
+              alt="STAR wordmark proposal"
+              width="350"
+              height="65"
+            />
+          </div>
+          <div class="logo-variants">
+            <div class="logo-variant">
+              <img
+                class="logo-small"
+                src="assets/star-wordmark.svg"
+                alt="STAR wordmark proposal at navigation size"
+                width="260"
+                height="48"
+              />
+              <p>Navigation-size preview · 155px wide</p>
+            </div>
+            <div class="logo-variant">
+              <img
+                class="logo-mono"
+                src="assets/star-wordmark.svg"
+                alt="STAR wordmark proposal in one color"
+                width="260"
+                height="48"
+              />
+              <p>Monochrome preview · one color</p>
+            </div>
+          </div>
+          <p class="guide-note">
+            This original SVG is a proposal, not an approved or
+            trademark-cleared logo. The same single-ink artwork is used at
+            navigation size and in the one-color sample. Review its silhouette,
+            readability, and contrast before treating it as final. Shared
+            source:
+            <code>assets/star-wordmark.svg</code>.
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="palette"
+        class="guide-section wrap"
+        aria-labelledby="palette-title"
+      >
+        <div class="section-heading">
+          <span class="section-number">02 / Color</span>
+          <h2 id="palette-title">Color has<br />a job to do.</h2>
+          <p>
+            Neutral roles used by both the storefront and guide. Swatches and
+            values come from shared CSS tokens.
+          </p>
+        </div>
+        <div class="guide-content">
+          <div class="palette-grid">
+            <article class="palette-card">
+              <div
+                class="color-swatch"
+                style="--swatch-color: var(--color-paper)"
+              ></div>
+              <h3>White</h3>
+              <code data-color-token="--color-paper">CSS token</code>
+              <p>Page background</p>
+            </article>
+            <article class="palette-card">
+              <div
+                class="color-swatch"
+                style="--swatch-color: var(--color-ink)"
+              ></div>
+              <h3>Ink</h3>
+              <code data-color-token="--color-ink">CSS token</code>
+              <p>Text and primary action</p>
+            </article>
+            <article class="palette-card">
+              <div
+                class="color-swatch"
+                style="--swatch-color: var(--color-accent)"
+              ></div>
+              <h3>Light gray</h3>
+              <code data-color-token="--color-accent">CSS token</code>
+              <p>Quiet emphasis and hover states</p>
+            </article>
+            <article class="palette-card">
+              <div
+                class="color-swatch"
+                style="--swatch-color: var(--color-soft)"
+              ></div>
+              <h3>Surface</h3>
+              <code data-color-token="--color-soft">CSS token</code>
+              <p>Product image surface</p>
+            </article>
+            <article class="palette-card">
+              <div
+                class="color-swatch"
+                style="--swatch-color: var(--color-muted)"
+              ></div>
+              <h3>Muted</h3>
+              <code data-color-token="--color-muted">CSS token</code>
+              <p>Supporting text</p>
+            </article>
+          </div>
+          <p class="guide-note">
+            Give each color a role. Check contrast for the actual text,
+            backgrounds, focus indicators, and button states you use.
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="type"
+        class="guide-section wrap"
+        aria-labelledby="type-title"
+      >
+        <div class="section-heading">
+          <span class="section-number">03 / Typography</span>
+          <h2 id="type-title">A clear<br />hierarchy.</h2>
+          <p>
+            Avenir Next with Helvetica Neue and sans-serif fallbacks is shared
+            by the storefront and guide.
+          </p>
+        </div>
+        <div class="guide-content">
+          <div class="type-specimen">
+            <span class="type-label">Display / shared family</span>
+            <p class="type-display">Effortlessly Simple.</p>
+          </div>
+          <div class="type-specimen">
+            <span class="type-label">Body / shared body family</span>
+            <p class="type-body">
+              Use clear language to help someone understand the product and
+              choose their next step. Keep the words grounded in what you
+              actually know.
+            </p>
+          </div>
+          <div class="type-specimen">
+            <span class="type-label">Label / shared monospace</span>
+            <p class="type-mono">One product. Deliberate choices.</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="spacing"
+        class="guide-section wrap"
+        aria-labelledby="spacing-title"
+      >
+        <div class="section-heading">
+          <span class="section-number">04 / Spacing</span>
+          <h2 id="spacing-title">Room to read.</h2>
+          <p>
+            Shared spacing tokens create a repeatable rhythm. Adapt the scale to
+            your direction.
+          </p>
+        </div>
+        <div class="guide-content">
+          <div class="spacing-grid">
+            <div class="spacing-token">
+              <div
+                class="spacing-bar"
+                style="--token-size: var(--space-1)"
+              ></div>
+              <span class="token-name">Space 1</span
+              ><code data-space-token="--space-1">CSS token</code>
+            </div>
+            <div class="spacing-token">
+              <div
+                class="spacing-bar"
+                style="--token-size: var(--space-2)"
+              ></div>
+              <span class="token-name">Space 2</span
+              ><code data-space-token="--space-2">CSS token</code>
+            </div>
+            <div class="spacing-token">
+              <div
+                class="spacing-bar"
+                style="--token-size: var(--space-3)"
+              ></div>
+              <span class="token-name">Space 3</span
+              ><code data-space-token="--space-3">CSS token</code>
+            </div>
+            <div class="spacing-token">
+              <div
+                class="spacing-bar"
+                style="--token-size: var(--space-4)"
+              ></div>
+              <span class="token-name">Space 4</span
+              ><code data-space-token="--space-4">CSS token</code>
+            </div>
+            <div class="spacing-token">
+              <div
+                class="spacing-bar"
+                style="--token-size: var(--space-5)"
+              ></div>
+              <span class="token-name">Space 5</span
+              ><code data-space-token="--space-5">CSS token</code>
+            </div>
+            <div class="spacing-token">
+              <div
+                class="spacing-bar"
+                style="--token-size: var(--space-6)"
+              ></div>
+              <span class="token-name">Space 6</span
+              ><code data-space-token="--space-6">CSS token</code>
+            </div>
+          </div>
+          <p class="guide-note">
+            Use smaller gaps for related information and larger gaps between
+            sections. Check the rhythm at phone and desktop widths.
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="buttons"
+        class="guide-section wrap"
+        aria-labelledby="buttons-title"
+      >
+        <div class="section-heading">
+          <span class="section-number">05 / Interaction</span>
+          <h2 id="buttons-title">The next<br />step, visible.</h2>
+          <p>These visual samples use the storefront’s button classes.</p>
+        </div>
+        <div class="guide-content">
+          <div class="button-samples">
+            <span class="button button-primary"
+              >Explore the Collection <span aria-hidden="true">↗</span></span
+            ><span class="button button-secondary"
+              >Choose a size <span aria-hidden="true">↗</span></span
+            >
+          </div>
+          <p class="guide-note">
+            Use a clear action label and a visible keyboard focus state. Try the
+            real size choice, validation, and demo-bag feedback on the
+            <a href="index.html">storefront</a>.
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="voice"
+        class="guide-section wrap"
+        aria-labelledby="voice-title"
+      >
+        <div class="section-heading">
+          <span class="section-number">06 / Voice</span>
+          <h2 id="voice-title">Words are<br />design, too.</h2>
+          <p>
+            Elegant, confident, and simple; sophisticated without unnecessary
+            formality or complexity.
+          </p>
+        </div>
+        <div class="guide-content">
+          <div class="voice-grid">
+            <div>
+              <h3>Voice traits</h3>
+              <p class="voice-example">Elegant. Confident. Simple.</p>
+              <p>Clear language, without unnecessary formality.</p>
+            </div>
+            <div>
+              <h3>Sample line</h3>
+              <p>
+                Effortlessly Simple. Always Elegant. A timeless everyday
+                essential that brings simplicity and elegance to everyday
+                outfits.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="guide-footer-note wrap">
+        <p>
+          <strong>A living reference.</strong> Change the shared tokens and
+          logo, then compare this board with the storefront at the same width.
+          Check the logo, typography, components, color roles, and voice text;
+          sharing a stylesheet alone does not keep every example current. Save
+          the reason for your choices in SPEC.
+        </p>
+        <a href="index.html"
+          >View the storefront <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </main>
+    <footer class="site-footer wrap">
+      <p>STAR <span class="footer-separator"> / </span> Live style guide</p>
+      <p class="footer-tagline">Fictional product demo.</p>
+      <a href="index.html">Storefront</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="STAR presents timeless everyday essentials with simple, elegant styling."
+    />
+    <title>STAR | Everyday essentials</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="shop.js" defer></script>
+  </head>
+  <body class="brand-storefront">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand-link" href="index.html" aria-label="STAR storefront home"
+        ><img
+          class="wordmark"
+          src="assets/star-wordmark.svg"
+          alt="STAR wordmark proposal"
+          width="260"
+          height="48"
+      /></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="#product-section" aria-current="page">Shop</a>
+        <a class="nav-link" href="styleguide.html">Style guide</a>
+        <a class="nav-link" href="studio.html"
+          >Studio <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+      <a class="bag-link" href="#demo-bag" aria-label="View demo bag"
+        >Demo bag <span id="bag-count" class="bag-count">0</span></a
+      >
+    </header>
+
+    <main id="main">
+      <section class="brand-hero wrap" aria-labelledby="brand-hero-title">
+        <div class="brand-hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span> STAR / Everyday
+          </p>
+          <h1 id="brand-hero-title">
+            Effortlessly Simple.<br />Always Elegant.
+          </h1>
+          <p class="hero-summary">
+            A timeless everyday essential that brings simplicity and elegance to
+            everyday outfits.
+          </p>
+          <a class="button button-primary" href="#product-section">
+            Explore the Collection <span aria-hidden="true">↘</span>
+          </a>
+        </div>
+        <figure class="brand-hero-visual">
+          <img
+            class="brand-hero-shirt"
+            src="assets/white-shirt.svg"
+            alt="Plain white short-sleeved T-shirt"
+            width="800"
+            height="880"
+            fetchpriority="high"
+          />
+          <figcaption class="micro-label">White T-shirt / demo</figcaption>
+        </figure>
+      </section>
+
+      <section
+        id="product-section"
+        class="product-section wrap"
+        aria-labelledby="product-title"
+      >
+        <div class="product-visual">
+          <div class="visual-label">
+            <span>STAR / Everyday</span><span>White T-shirt</span>
+          </div>
+          <img
+            class="shirt-image"
+            src="assets/white-shirt.svg"
+            alt="Plain white short-sleeved T-shirt"
+            width="800"
+            height="880"
+            fetchpriority="high"
+          />
+          <div class="image-caption">
+            <span>A simple essential for everyday outfits.</span
+            ><span aria-hidden="true">↙</span>
+          </div>
+        </div>
+        <div class="product-information">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span> STAR / Demo only
+          </p>
+          <h2 id="product-title">The white T-shirt.</h2>
+          <p class="product-intro">A white T-shirt for everyday outfits.</p>
+          <p class="muted product-description">
+            Choose a size to see how this classroom demo works. No additional
+            product claims are supplied.
+          </p>
+          <div class="price-row">
+            <p class="price">$28 <span>USD</span></p>
+            <span class="micro-label">Fictional demo price</span>
+          </div>
+          <form id="product-form" class="product-form" novalidate>
+            <fieldset aria-describedby="size-help size-error">
+              <legend>Choose a size</legend>
+              <p id="size-help" class="field-help">
+                Demo sizes: S, M, L, and XL.
+              </p>
+              <div class="size-options">
+                <label class="size-option"
+                  ><input type="radio" name="size" value="S" /><span
+                    >S</span
+                  ></label
+                >
+                <label class="size-option"
+                  ><input type="radio" name="size" value="M" /><span
+                    >M</span
+                  ></label
+                >
+                <label class="size-option"
+                  ><input type="radio" name="size" value="L" /><span
+                    >L</span
+                  ></label
+                >
+                <label class="size-option"
+                  ><input type="radio" name="size" value="XL" /><span
+                    >XL</span
+                  ></label
+                >
+              </div>
+              <p id="size-error" class="field-error" role="alert" hidden>
+                Choose a size before adding the shirt to your demo bag.
+              </p>
+            </fieldset>
+            <button class="button button-primary add-button" type="submit">
+              Add to demo bag <span aria-hidden="true">↗</span>
+            </button>
+          </form>
+          <p class="demo-disclaimer">
+            A classroom interaction, using fictional product data. No order,
+            payment, or personal information is collected.
+          </p>
+          <dl class="product-facts">
+            <div>
+              <dt>Color</dt>
+              <dd>White</dd>
+            </div>
+            <div>
+              <dt>Brand identity</dt>
+              <dd>STAR</dd>
+            </div>
+            <div>
+              <dt>Product claims</dt>
+              <dd>None supplied</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section
+        id="demo-bag"
+        class="bag-section wrap"
+        aria-labelledby="bag-title"
+      >
+        <div>
+          <p class="eyebrow">A small working interaction</p>
+          <h2 id="bag-title">Your demo bag.</h2>
+        </div>
+        <div class="bag-details">
+          <p
+            id="bag-status"
+            class="bag-message"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            Your demo bag is empty. Choose a size to try it.
+          </p>
+          <ul id="bag-items" class="bag-items"></ul>
+          <button id="clear-bag" class="text-button" type="button" disabled>
+            Empty demo bag
+          </button>
+          <p class="field-help">
+            The bag resets when this page reloads. There is no checkout.
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="styling-guide"
+        class="styling-section wrap"
+        aria-labelledby="styling-title"
+      >
+        <div class="styling-intro">
+          <p class="eyebrow">A complimentary styling guide</p>
+          <h2 id="styling-title">One tee.<br />Your everyday.</h2>
+          <p class="styling-intro-text">
+            Three simple outfit ideas, available without choosing a size or
+            adding anything to the demo bag.
+          </p>
+        </div>
+        <div class="styling-content">
+          <div class="styling-ideas">
+            <article class="styling-idea">
+              <p class="micro-label">01 / Class</p>
+              <h3>Relaxed denim</h3>
+              <p class="styling-idea-copy">
+                Try straight-leg denim and simple sneakers.
+              </p>
+            </article>
+            <article class="styling-idea">
+              <p class="micro-label">02 / Coffee</p>
+              <h3>Easy layers</h3>
+              <p class="styling-idea-copy">
+                Add an open overshirt and relaxed trousers.
+              </p>
+            </article>
+            <article class="styling-idea">
+              <p class="micro-label">03 / Going out</p>
+              <h3>Clean contrast</h3>
+              <p class="styling-idea-copy">
+                Tuck it into tailored trousers with a simple belt.
+              </p>
+            </article>
+          </div>
+          <div id="style-preference-form" class="style-preference-form">
+            <fieldset aria-describedby="style-preference-help">
+              <legend>Find a pairing for your style</legend>
+              <p id="style-preference-help" class="field-help">
+                Optional. Choose a direction to see a matching outfit idea.
+              </p>
+              <div class="style-preference-options">
+                <label class="style-preference-option">
+                  <input type="radio" name="style-preference" value="relaxed" />
+                  <span>Relaxed</span>
+                </label>
+                <label class="style-preference-option">
+                  <input type="radio" name="style-preference" value="layered" />
+                  <span>Layered</span>
+                </label>
+                <label class="style-preference-option">
+                  <input
+                    type="radio"
+                    name="style-preference"
+                    value="polished"
+                  />
+                  <span>Polished</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+          <p
+            id="style-preference-result"
+            class="style-preference-result"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            Choose a direction to see a styling suggestion.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>
+        STAR <span class="footer-separator"> / </span> Fictional product demo
+      </p>
+      <p class="footer-tagline">No checkout or payment.</p>
+      <a href="styleguide.html">Brand details</a>
+    </footer>
+  </body>
+</html>
